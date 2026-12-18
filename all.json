@@ -23,6 +23,62 @@
   {
    "name": "俊佬",
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/junlao.json"
+  },
+  {
+   "name": "本地库-拾光",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/shiguang/api.json"
+  },
+  {
+   "name": "本地库-欧歌",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/ouge/api.json"
+  },
+  {
+   "name": "本地库-天微",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/tianwei/api.json"
+  },
+  {
+   "name": "本地库-饭太硬",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/fantaiying/api.json"
+  },
+  {
+   "name": "本地库-少儿教育",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/shaoer/api.json"
+  },
+  {
+   "name": "本地库-戏曲音乐",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/xiqu/api.json"
+  },
+  {
+   "name": "本地库-小米",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/xiaomi/api.json"
+  },
+  {
+   "name": "本地库-缘起",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/yuanqi/api.json"
+  },
+  {
+   "name": "本地库-摸鱼儿",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/moyuer/api.json"
+  },
+  {
+   "name": "本地库-王二小",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/wangerxiao/api.json"
+  },
+  {
+   "name": "本地库-肥猫",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/feimao/api.json"
+  },
+  {
+   "name": "本地库-pro",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/pro/demo.json"
+  },
+  {
+   "name": "本地库-小虎斑",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/xiaohuban/tvbox.json"
+  },
+  {
+   "name": "本地库-TVBoxOSC",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/ff/tvboxosc/api.json"
   }
  ]
 }
