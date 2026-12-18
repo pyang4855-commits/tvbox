@@ -1,0 +1,28 @@
+{
+ "urls": [
+  {
+   "name": "摸鱼儿",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/moyuer.json"
+  },
+  {
+   "name": "牛虎",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/niuhu.json"
+  },
+  {
+   "name": "王二小",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/wangerxiao.json"
+  },
+  {
+   "name": "肥猫",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/feimao.json"
+  },
+  {
+   "name": "小盒子",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/xiaohezi.json"
+  },
+  {
+   "name": "俊佬",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pyang4855-commits/tvbox/main/junlao.json"
+  }
+ ]
+}
